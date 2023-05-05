@@ -11,7 +11,7 @@
     - ⬜ BTキー押下中の各種オプションおよびプレイ状況表示
     - ⬜ ジャンルアイコン
     - ⬜ Allフォルダ
-    - ⬜ Backボタン(Escキー)・Backspaceキーでフォルダを閉じる
+    - ☑ Backボタン(Escキー)・Backspaceキーでフォルダを閉じる
 - プレイ画面
     - ノーツ判定
         - BT/FXノーツの判定
@@ -41,14 +41,14 @@
         - ⬜ 半回転エフェクト
         - ⬜ ばねエフェクト
         - レーンズーム
-            - ⬜ `zoom_top`
+            - ☑ `zoom_top`
             - ⬜ `zoom_top`(旧バージョン)
-            - ⬜ `zoom_bottom`
+            - ☑ `zoom_bottom`
             - ⬜ `zoom_side`
             - ⬜ `center_split`
         - ⬜ 傾きの大きさ変更(`NORMAL`/`BIGGER`/`BIGGEST`)
         - ⬜ 傾きキープ
-        - ⬜ 手動傾き指定
+        - ☑ 手動傾き指定
         - ⬜ 譜面停止
     - 音声エフェクト
         - ☑ Retrigger、Gate、Flanger、Bitcrusher、Wobble、Tapestop、Echo、PEAK、HPF、LPF
