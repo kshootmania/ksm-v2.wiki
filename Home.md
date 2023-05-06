@@ -45,7 +45,7 @@
             - ⬜ `zoom_top`(旧バージョン)
             - ☑ `zoom_bottom`
             - ⬜ `zoom_side`
-            - ⬜ `center_split`
+            - ☑ `center_split`
         - ⬜ 傾きの大きさ変更(`NORMAL`/`BIGGER`/`BIGGEST`)
         - ⬜ 傾きキープ
         - ☑ 手動傾き指定
