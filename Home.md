@@ -44,8 +44,10 @@
             - ☑ `zoom_top`
             - ⬜ `zoom_top`(旧バージョン)
             - ☑ `zoom_bottom`
-            - ⬜ `zoom_side`
+            - ☑ `zoom_side`
             - ☑ `center_split`
+            - ⬜ 滑らかに推移させる(旧バージョン)
+            - ⬜ 不具合再現(旧バージョン)
         - ⬜ 傾きの大きさ変更(`NORMAL`/`BIGGER`/`BIGGEST`)
         - ⬜ 傾きキープ
         - ☑ 手動傾き指定
