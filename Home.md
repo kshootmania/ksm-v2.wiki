@@ -54,8 +54,8 @@
         - ☑ 手動傾き指定
         - ⬜ 譜面停止
     - 音声エフェクト
-        - ☑ Retrigger、Gate、Flanger、Bitcrusher、Wobble、Tapestop、Echo、PEAK、HPF、LPF
-        - ⬜ PitchShift、Phaser、Sidechain
+        - ☑ Retrigger、Gate、Flanger、Bitcrusher、Wobble、Tapestop、Echo、Sidechain、PEAK、HPF、LPF
+        - ⬜ PitchShift、Phaser
         - ⬜ SwitchAudio
         - ⬜ f/fp音源指定
         - ☑ ピーキングフィルタの遅延時間(`pfilterdelay`)
@@ -71,13 +71,13 @@
 - ☑ リザルト画面
 - OPTION画面
     - ☑ 基本設定
-    - ⬜ キーコンフィグ
+    - ☑ キーコンフィグ
 - 各種機能
     - ☑ 多言語サポート
     - ☑ config.iniの保存・読み込み
     - ☑ スコア保存・読み込み
     - ⬜ プレイヤー切り替え
-    - ⬜ 各画面のBGM再生
+    - ☑ 各画面のBGM再生
     - INPUT GATE
         - ⬜ INPUT GATE画面からのダウンロード
         - ⬜ INPUT GATE画面での自動アップデート
