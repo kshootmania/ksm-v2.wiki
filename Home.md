@@ -6,7 +6,7 @@
     - ☑ 楽曲プレビュー再生
     - ☑ フォルダ表示
     - ☑ サブフォルダ表示
-    - ⬜ レベルソート
+    - ☑ レベルソート
     - ☑ 譜面選択とプレイ開始
     - ⬜ BTキー押下中の各種オプションおよびプレイ状況表示
     - ☑ ジャンルアイコン
@@ -27,7 +27,7 @@
         - ☑ スコア計算
         - ☑ コンボ数記録
         - ☑ ゲージ増減
-        - ⬜ゲージの種類(NORMAL/EASY/HARD)
+        - ⬜ ゲージの種類(NORMAL/EASY/HARD)
     - グラフィック
         - ☑ 背景(bg)表示(※画像ファイル名による指定は未実装)
         - ☑ 背景アニメーション(layer)表示(※速度指定、画像ファイル名による指定は未実装)
@@ -54,9 +54,8 @@
         - ☑ 手動傾き指定
         - ⬜ 譜面停止
     - 音声エフェクト
-        - ☑ Retrigger、Gate、Flanger、Bitcrusher、Wobble、Tapestop、Echo、Sidechain、PEAK、HPF、LPF
-        - ⬜ PitchShift、Phaser
-        - ⬜ SwitchAudio
+        - ☑ Retrigger、Gate、Flanger、Bitcrusher、Wobble、Tapestop、Echo、Sidechain、PitchShift、Phaser、PEAK、HPF、LPF
+        - ☑ SwitchAudio
         - ⬜ f/fp音源指定
         - ☑ ピーキングフィルタの遅延時間(`pfilterdelay`)
         - ⬜ ピーキングフィルタの強さ指定(`pfiltergain`)のPEAK/HPF/LPFへの反映
@@ -66,7 +65,7 @@
         - ☑ 効果音付きチップFXノーツ
     - ユーザー定義エフェクト
         - ☑ `#define_fx`/`#define_filter`
-        - ⬜ 途中パラメータ変更
+        - ☑ 途中パラメータ変更
     - ⬜ プレイ前のスプラッシュ画面
 - ☑ リザルト画面
 - OPTION画面
@@ -76,7 +75,7 @@
     - ☑ 多言語サポート
     - ☑ config.iniの保存・読み込み
     - ☑ スコア保存・読み込み
-    - ⬜ プレイヤー切り替え
+    - ☑ プレイヤー切り替え
     - ☑ 各画面のBGM再生
     - INPUT GATE
         - ⬜ INPUT GATE画面からのダウンロード
@@ -86,7 +85,7 @@
     - ⬜ インターネットランキングシステム
     - ⬜ conf.iniによるフォルダ一括指定
     - ⬜ foldername.csvによる表示フォルダ名変更
-    - ⬜ オートプレイ
+    - ☑ オートプレイ
     - ⬜ AUTO SYNC
     - ⬜ コースモード
     - ⬜ 楽曲名・アーティスト名の画像表示
