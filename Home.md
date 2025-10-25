@@ -8,9 +8,10 @@
     - ☑ サブフォルダ表示
     - ☑ レベルソート
     - ☑ 譜面選択とプレイ開始
-    - ⬜ BTキー押下中の各種オプションおよびプレイ状況表示
+    - ☑ BTキー押下中の各種オプション
+    - ⬜ 3つのBTキー同時押下中のプレイ状況表示
     - ☑ ジャンルアイコン
-    - ⬜ Allフォルダ
+    - ☑ Allフォルダ
     - ☑ Backボタン(Escキー)・Backspaceキーでフォルダを閉じる
 - プレイ画面
     - ノーツ判定
@@ -27,7 +28,7 @@
         - ☑ スコア計算
         - ☑ コンボ数記録
         - ☑ ゲージ増減
-        - ⬜ ゲージの種類(NORMAL/EASY/HARD)
+        - ☑ ゲージの種類(NORMAL/EASY/HARD)
     - グラフィック
         - ☑ 背景(bg)表示(※画像ファイル名による指定は未実装)
         - ☑ 背景アニメーション(layer)表示(※速度指定、画像ファイル名による指定は未実装)
@@ -40,25 +41,25 @@
         - ☑ はみ出しLASER
         - ☑ 回転エフェクト
         - ☑ 半回転エフェクト
-        - ⬜ ばねエフェクト
+        - ☑ ばねエフェクト
         - レーンズーム
             - ☑ `zoom_top`
-            - ⬜ `zoom_top`(旧バージョン)
+            - ☑ `zoom_top`(旧バージョン)
             - ☑ `zoom_bottom`
             - ☑ `zoom_side`
             - ☑ `center_split`
-            - ⬜ 滑らかに推移させる(旧バージョン)
-            - ⬜ 不具合再現(旧バージョン)
+            - ☑ 滑らかに推移させる(旧バージョン)
+            - ☑ 不具合再現(旧バージョン)
         - ☑ 傾きの大きさ変更(`NORMAL`/`BIGGER`/`BIGGEST`)
         - ☑ 傾きキープ
         - ☑ 手動傾き指定
-        - ⬜ 譜面停止
+        - ☑ 譜面停止
     - 音声エフェクト
         - ☑ Retrigger、Gate、Flanger、Bitcrusher、Wobble、Tapestop、Echo、Sidechain、PitchShift、Phaser、PEAK、HPF、LPF
         - ☑ SwitchAudio
         - ⬜ f/fp音源指定
         - ☑ ピーキングフィルタの遅延時間(`pfilterdelay`)
-        - ⬜ ピーキングフィルタの強さ指定(`pfiltergain`)のPEAK/HPF/LPFへの反映
+        - ☑ ピーキングフィルタの強さ指定(`pfiltergain`)のPEAK/HPF/LPFへの反映
     - 効果音再生
         - ☑ 直角LASERの効果音(※種類変更は未実装)
         - ☑ ASSIST TICK
@@ -84,7 +85,7 @@
     - ⬜ Twitterへのリザルト投稿
     - ⬜ インターネットランキングシステム
     - ⬜ conf.iniによるフォルダ一括指定
-    - ⬜ foldername.csvによる表示フォルダ名変更
+    - ☑ foldername.csvによる表示フォルダ名変更
     - ☑ オートプレイ
     - ⬜ AUTO SYNC
     - ⬜ コースモード
