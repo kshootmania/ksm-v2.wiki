@@ -9,7 +9,7 @@
     - ☑ レベルソート
     - ☑ 譜面選択とプレイ開始
     - ☑ BTキー押下中の各種オプション
-    - ⬜ 3つのBTキー同時押下中のプレイ状況表示
+    - ☑ 3つのBTキー同時押下中のプレイ状況表示
     - ☑ ジャンルアイコン
     - ☑ Allフォルダ
     - ☑ Backボタン(Escキー)・Backspaceキーでフォルダを閉じる
@@ -57,7 +57,7 @@
     - 音声エフェクト
         - ☑ Retrigger、Gate、Flanger、Bitcrusher、Wobble、Tapestop、Echo、Sidechain、PitchShift、Phaser、PEAK、HPF、LPF
         - ☑ SwitchAudio
-        - ⬜ f/fp音源指定
+        - ☑ f/fp音源指定
         - ☑ ピーキングフィルタの遅延時間(`pfilterdelay`)
         - ☑ ピーキングフィルタの強さ指定(`pfiltergain`)のPEAK/HPF/LPFへの反映
     - 効果音再生
@@ -67,7 +67,7 @@
     - ユーザー定義エフェクト
         - ☑ `#define_fx`/`#define_filter`
         - ☑ 途中パラメータ変更
-    - ⬜ プレイ前のスプラッシュ画面
+    - ☑ プレイ前のスプラッシュ画面
 - ☑ リザルト画面
 - OPTION画面
     - ☑ 基本設定
